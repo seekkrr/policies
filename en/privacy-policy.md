@@ -90,7 +90,7 @@ The access token Meta gives us is stored encrypted and never leaves our servers.
 ### Deleting Your Instagram Data
 You can ask us to delete your Instagram data at any time:
 - **From Instagram or Facebook:** remove SeekKrr Creators under Settings → Website permissions → Apps and websites (Instagram) or Settings & privacy → Settings → Business integrations (Facebook), and ask for your data to be deleted. We delete it as soon as Meta passes the request to us, and you receive a confirmation code.
-- **In the SeekKrr app:** delete your account from Profile → Settings → Delete account.
+- **In the SeekKrr app:** delete your account from the Profile tab: Delete Account, at the bottom.
 - **By email:** write to [support@seekkrr.com](mailto:support@seekkrr.com) from the email address on your SeekKrr account.
 
 When we delete it, we remove the connection to your Instagram account and its access token, and the insights, audience data and content stats we stored. The Instagram handle you entered on your creator profile stays, but it is no longer marked as verified. Full instructions, and a page to check the status of a request with your confirmation code, are at [seekkrr.com/data-deletion](https://seekkrr.com/data-deletion).
