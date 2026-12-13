@@ -81,8 +81,6 @@ When you connect your Instagram account, we read:
 - **Businesses you apply to or collaborate with** see a verified mark on your profile, your follower count, your 30-day average reel reach and engagement rate, and your top three audience cities. They see the full stats of a post, reel or story only when you made it for them as part of a collab.
 - **SeekKrr administrators** can see all of it, to review creator applications and support collabs.
 
-### What We Never Do
-Meta's permission screen may also list permissions for messages and events. We do not use them: we never post on your behalf, never read or send your messages, and do not log any events for you.
 
 ### Storage and Retention
 The access token Meta gives us is stored encrypted and never leaves our servers. We keep your Instagram data while your account is connected. If you disconnect Instagram, we stop reading your account and delete the access token, but we keep the data already collected (your profile shows Instagram as disconnected, and you can reconnect) until you ask us to delete it.
