@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 version: "1.0.0"
-lastUpdated: "December 3, 2026"
+lastUpdated: "December 14, 2026"
 entity: "SOLOQUEST PRIVATE LIMITED"
 jurisdiction: "Uttar Pradesh, India"
 contactEmail: "support@seekkrr.com"
@@ -10,7 +10,7 @@ contactPhone: "+91 9310785883"
 
 # Privacy Policy
 
-**Last updated:** December 3, 2026
+**Last updated:** December 14, 2026
 
 Welcome to **SeekKrr**, operated by **SOLOQUEST PRIVATE LIMITED** ("Company", "we", "our", "us"). We are committed to protecting your personal information and your right to privacy. 
 
@@ -93,7 +93,47 @@ You can ask us to delete your Instagram data at any time:
 
 When we delete it, we remove the connection to your Instagram account and its access token, and the insights, audience data and content stats we stored. The Instagram handle you entered on your creator profile stays, but it is no longer marked as verified. Full instructions, and a page to check the status of a request with your confirmation code, are at [seekkrr.com/data-deletion](https://seekkrr.com/data-deletion).
 
-## 6. Information Sharing and Disclosure
+## 6. YouTube Data (for Creators)
+
+Creators can connect a YouTube channel to SeekKrr by signing in with Google and choosing the channel. Connecting is how a creator proves that they own the channel. SeekKrr uses the YouTube API Services to read the channel, with read-only access.
+
+By connecting YouTube you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms). Google's handling of your data is covered by the [Google Privacy Policy](https://policies.google.com/privacy).
+
+### What We Read
+When you connect your YouTube channel, we read:
+- **Channel:** your channel name and handle, subscriber count and total views.
+- **Videos:** the list of your videos, with their view, like and comment counts.
+- **Channel analytics for the last 30 days:** views, watch time, likes, comments, shares and subscribers gained.
+- **Audience demographics:** the countries, cities, age ranges and genders of your viewers. YouTube provides these as totals, not as details of individual viewers.
+
+### Why We Use It
+- **To verify your channel:** to confirm that you own the YouTube channel on your creator profile.
+- **To show businesses real numbers:** when you apply to a business, it sees figures read directly from YouTube instead of numbers typed in by hand.
+- **To show you your numbers** in the SeekKrr app.
+
+### Who Can See It
+- **You** can see all of it.
+- **Businesses you apply to or collaborate with** see a verified mark on your profile and your channel's numbers, such as your subscriber count, recent views and engagement, and where your audience is.
+- **SeekKrr administrators** can see all of it, to review creator applications and support collabs.
+
+### Storage and Retention
+The access token Google gives us is stored encrypted and never leaves our servers. While your channel is connected, we refresh your YouTube data every day, and we never keep YouTube data that is more than 30 days old: if we cannot refresh it for 30 days, we delete it. If you disconnect YouTube in the app, or revoke SeekKrr's access in your Google account, we stop reading your channel and delete the access token and all the YouTube data we stored within 7 days.
+
+### What SeekKrr Never Does
+SeekKrr only reads your channel. We never upload, post, comment, like, subscribe or change anything on YouTube for you, and we never sell your YouTube data, share it with advertisers, or use it for anything other than the purposes above.
+
+### Deleting Your YouTube Data or Revoking Access
+You can remove SeekKrr's access and have your YouTube data deleted at any time:
+- **In the SeekKrr app:** disconnect YouTube from your creator profile. We delete your YouTube data within 7 days.
+- **From your Google account:** remove SeekKrr at [security.google.com/settings/security/permissions](https://security.google.com/settings/security/permissions). We delete your YouTube data within 7 days of the revocation.
+- **By email or on our website:** follow the steps at [seekkrr.com/data-deletion](https://seekkrr.com/data-deletion), or write to [support@seekkrr.com](mailto:support@seekkrr.com) from the email address on your SeekKrr account.
+
+When we delete it, we remove the connection to your channel, its access token, and the channel stats, video stats, analytics and audience data we stored. Your channel is then no longer marked as verified on your creator profile.
+
+### Google API Services User Data Policy
+SeekKrr's use and transfer of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.
+
+## 7. Information Sharing and Disclosure
 
 We may process or share your data that we hold based on the following legal basis:
 
@@ -103,19 +143,19 @@ We may process or share your data that we hold based on the following legal basi
 - **Legal Obligations:** We may disclose your information where we are legally required to do so in order to comply with applicable law, governmental requests, a judicial proceeding, court order, or legal process.
 - **Vital Interests:** We may disclose your information where we believe it is necessary to investigate, prevent, or take action regarding potential violations of our policies, suspected fraud, situations involving potential threats to the safety of any person and illegal activities, or as evidence in litigation in which we are involved.
 
-## 7. Keeping Your Information Safe
+## 8. Keeping Your Information Safe
 
 We have implemented appropriate technical and organizational security measures designed to protect the security of any personal information we process. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure.
 
-## 8. What Are Your Privacy Rights?
+## 9. What Are Your Privacy Rights?
 
 Depending on your geographic location, you may have specific rights regarding your personal information, such as the right to request access to and receive information about the personal information we maintain about you, update and correct inaccuracies in your personal information, restrict or object to the processing of your personal information, have the information anonymized or deleted, as appropriate, or exercise your right to data portability to easily transfer your personal information to another company.
 
-## 9. Updates to This Notice
+## 10. Updates to This Notice
 
 We may update this privacy notice from time to time. The updated version will be indicated by an updated "Last updated" date, and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification.
 
-## 10. Contact Us
+## 11. Contact Us
 
 If you have questions or comments about this notice, you may email us at [support@seekkrr.com](mailto:support@seekkrr.com), call us at **+91 9310785883**, or by post to:
 
