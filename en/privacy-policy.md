@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 version: "1.0.0"
-lastUpdated: "December 14, 2026"
+lastUpdated: "December 18, 2026"
 entity: "SOLOQUEST PRIVATE LIMITED"
 jurisdiction: "Uttar Pradesh, India"
 contactEmail: "support@seekkrr.com"
@@ -10,7 +10,7 @@ contactPhone: "+91 9310785883"
 
 # Privacy Policy
 
-**Last updated:** December 14, 2026
+**Last updated:** December 18, 2026
 
 Welcome to **SeekKrr**, operated by **SOLOQUEST PRIVATE LIMITED** ("Company", "we", "our", "us"). We are committed to protecting your personal information and your right to privacy. 
 
