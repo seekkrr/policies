@@ -30,6 +30,14 @@ We collect personal information that you voluntarily provide to us when you regi
 ### Automatically Collected Information
 We automatically collect certain information when you visit, use, or navigate the Services. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, and information about how and when you use our Services.
 
+### Analytics and Session Recordings
+To understand how the app is used and to fix problems, the SeekKrr app uses two analytics services:
+
+- **PostHog** records the screens you open, the actions you take (for example applying to a collab or booking an experience), crashes and errors, your device type and app version, and the name of the area you are exploring (never your exact location). Once you sign in, these are linked to your SeekKrr user ID, name and username, and to counts such as how many collabs you have applied to.
+- **Microsoft Clarity** records how you move through the app's screens, as session recordings and heatmaps. Names, photos and other personal content are masked before anything leaves your phone, and the text you type is never recorded. Clarity receives your SeekKrr user ID and the name of the area you are exploring, but not your name, phone number or email address.
+
+We never send your phone number, email address, messages or anything you type to either service. Accounts used by SeekKrr staff are not tracked. We use this information only to improve SeekKrr, not for advertising, and neither service sells it. You can switch both off at any time with **Share usage data** in the app's profile settings. Microsoft's use of Clarity data is described in the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement), and PostHog's in the [PostHog privacy policy](https://posthog.com/privacy).
+
 ## 2. General Data Protection Regulation (GDPR) / Data Protection
 
 We are a Data Controller of your information. SOLOQUEST PRIVATE LIMITED's legal basis for collecting and using the personal information described in this Privacy Policy depends on the Personal Information we collect and the specific context in which we collect the information:
