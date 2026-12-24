@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy"
 version: "1.0.0"
-lastUpdated: "December 18, 2026"
+lastUpdated: "December 24, 2026"
 entity: "SOLOQUEST PRIVATE LIMITED"
 jurisdiction: "Uttar Pradesh, India"
 contactEmail: "support@seekkrr.com"
@@ -10,7 +10,7 @@ contactPhone: "+91 9310785883"
 
 # Privacy Policy
 
-**Last updated:** December 18, 2026
+**Last updated:** December 24, 2026
 
 Welcome to **SeekKrr**, operated by **SOLOQUEST PRIVATE LIMITED** ("Company", "we", "our", "us"). We are committed to protecting your personal information and your right to privacy. 
 
@@ -25,7 +25,7 @@ We collect personal information that you voluntarily provide to us when you regi
 - Phone numbers
 - Email addresses
 - Passwords
-- Payment data (processed securely by PhonePe; we do not store full card numbers)
+- Payment data (processed securely by Razorpay; we do not store full card numbers)
 
 ### Automatically Collected Information
 We automatically collect certain information when you visit, use, or navigate the Services. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, and information about how and when you use our Services.
@@ -57,15 +57,15 @@ We use personal information collected via our Services for a variety of business
 - **To manage user accounts.**
 - **To fulfill and manage your orders**, payments, and refunds.
 - **To respond to user inquiries/offer support to users.**
-- **To deliver and facilitate delivery of services to the user**, particularly location-based quest delivery.
+- **To deliver and facilitate delivery of services to the user**, including showing places near you, confirming check-ins, and running collabs, experiences and quests.
 - **To respond to legal requests and prevent harm.**
 
 ## 4. Location Data
 
-SeekKrr is a location-based quest platform. To function properly, we require access to your device's location services. 
+SeekKrr helps you find local places and confirms visits to them, so some features need access to your device's location services. 
 
-- **Foreground Location:** Used to track your progress on active quests, verify you have reached waypoints, and provide directions.
-- **Background Location:** Used only during active quests if you switch apps, to ensure your quest progress is maintained. We do not track your location when you are not actively engaging with a quest or the app in the background.
+- **Foreground Location:** Used while the app is open to show your position on the map, show places near you, confirm check-ins (including for collabs), provide directions, and verify that you have reached the stops on a quest.
+- **Background Location:** Not used. We do not track your location while the app is in the background.
 
 ## 5. Instagram Data (for Creators)
 

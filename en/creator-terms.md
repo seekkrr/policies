@@ -1,7 +1,7 @@
 ---
 title: "Creator Terms and Conditions"
 version: "1.0.0"
-lastUpdated: "March 18, 2026"
+lastUpdated: "December 24, 2026"
 entity: "SOLOQUEST PRIVATE LIMITED"
 jurisdiction: "Uttar Pradesh, India"
 contactEmail: "support@seekkrr.com"
@@ -10,11 +10,13 @@ contactPhone: "+91 9310785883"
 
 # Creator Terms and Conditions
 
-**Last updated:** March 18, 2026
+**Last updated:** December 24, 2026
 
 Welcome to the SeekKrr Creator Portal! These Terms and Conditions ("Terms") govern your access to and use of the SeekKrr Creator Portal. By registering as a Creator and submitting content, you agree to be bound by these Terms, as well as the general SeekKrr [Terms and Conditions](terms-and-conditions.md).
 
 ## 1. The Creator Role
+Creators can take part in collabs, where a local business offers a stay, a meal or an experience in exchange for content. Collabs are covered by the Creator Collab Terms, which you accept in the SeekKrr app. The rest of these Terms cover the content you publish through the Creator Portal.
+
 As a contributor to the SeekKrr platform, you are granted access to our Creator Portal to design, upload, and publish self-guided quests, including clues, location data, and associated media ("Creator Content"). Your primary objective is to develop engaging, gamified travel experiences optimized for solo travelers.
 
 ## 2. Content Guidelines & Safety
@@ -56,7 +58,7 @@ SeekKrr may suspend or terminate access to the Creator Portal at its discretion 
 These Terms may be updated as the platform evolves. Significant changes will be communicated via your registered email. Continued use of the Portal following such updates constitutes acceptance of the revised Terms.
 
 ## 9. Grievance Redressal
-In accordance with IT Rules 2026, the Grievance Officer for SOLOQUEST PRIVATE LIMITED is **Rishabh Maheshwari**, reachable at **grievance@seekkrr.com** or **+91 9310785883**. Complaints will be acknowledged within 24 hours.
+In accordance with IT Rules 2026, the Grievance Officer for SOLOQUEST PRIVATE LIMITED is **Sudhanshu Rai**, reachable at **grievance@seekkrr.com** or **+91 9310785883**. Complaints will be acknowledged within 24 hours.
 
 ## 10. Contact
 If you have any questions, contact us at [support@seekkrr.com](mailto:support@seekkrr.com) or **+91 9310785883**.
